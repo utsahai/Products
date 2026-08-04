@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/Sidebar.tsx","./src/main.tsx","./src/store.tsx","./src/types.ts","./src/components/Modal.tsx","./src/components/ProgressBar.tsx","./src/hooks/useLocalStorage.ts","./src/utils/cx.ts","./src/views/Dashboard.tsx","./src/views/JobTracker.tsx","./src/views/SkillsMatrix.tsx"],"version":"5.9.3"}
